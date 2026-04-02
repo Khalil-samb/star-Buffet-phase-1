@@ -1,0 +1,159 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+    Acceuil
+{% endblock title %}
+
+
+{% block content %}   
+    <section id="accueil">
+        <div class="position">
+            <div class="description">
+                <h1><strong>Decouvrez la <span >cuisine Sénégalaise</span></strong></h1>
+                <p>Explorez les saveurs authentiques du Senegal. <br> Du thiéboudienne aux Alloco, apprenez les secrets de la cuisine <br> sénégalaise avec nos chefs experts.</p>
+            </div>
+            <div class="image">
+                <img src="{% static 'images/thieboudieunerouge.JPG' %}" alt="thiébou dieune ">
+
+            </div>
+        </div>
+
+    </section>
+    <section id="Restaurants">
+        <!-- <h2 style="color: antiquewhite;">Restaurants</h2> -->
+        <div class="restos">
+            <strong>100+</strong>
+            <P>Restaurants partenaires</P>
+        </div>
+        <div class="restos">
+            <strong>30min</strong>
+            <p>livraison moyenne.</p>
+        </div>
+        <div class="restos">
+            <strong>50+</strong>
+            <p>Cours de cuisine</p>
+        </div>
+        <div class="restos">
+            <strong>4.8/5</strong>
+            <p>Note moyenne</p>
+        </div>
+
+    </section>
+    <section id="cuisine">
+        <div class="first">
+            <h1>Nos Service</h1>
+            <p>Découvrez nos services de qualité pour tous vos besoins culinaires</p>
+        </div>
+        <div class="second">
+            <div class="bote">
+                <h2><strong>trouver un restaurant</strong></h2>
+                <span>Commander vos plats préférés et faites-vous livrer à domicile. </span>
+            </div>
+            <div class="bote">
+                <h2><strong>Cours de cuisine</strong></h2>
+                <span>Apprenez à cuisiner avec nos chefs professionnels en direct ou en replay</span>
+            </div>
+            <div class="bote">
+                <h2><strong>Services de traiteur</strong></h2>
+                <span>Organiser vos événements avec nos services de traiteur professionnels.</span>
+            </div>
+        </div>
+
+    </section>
+    <section id="Traiteurs">
+        <h2>Trouver les Restaurants les plus proches de vous</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61744.4210828271!2d-17.50711044059433!3d14.711103815339962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec172f5b3c5bb71%3A0xb17c17d92d5db21f!2sDakar!5e0!3m2!1sfr!2ssn!4v1766165785088!5m2!1sfr!2ssn" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+    <section class="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <h2 id="testimonials-title">Ce que disent nos clients à propos des restaurants</h2>
+
+      <div class="cards" role="list">
+        <!-- 1. Fatou Diop -->
+        <article class="card" >
+          <div class="card-header">
+            <div class="avatar" aria-hidden="true">
+              <span class="avatar-initials">FD</span>
+            </div>
+            <div class="identity">
+              <h3 class="name">Fatou Diop</h3>
+              <div class="rating" >
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+              </div>
+            </div>
+          </div>
+          <p class="comment">Excellent service ! Les plats sont délicieux et la livraison rapide.</p>
+        </article>
+        <!-- 2. Mamadou Diallo -->
+        <article class="card">
+          <div class="card-header">
+            <div class="avatar" aria-hidden="true">
+              <span class="avatar-initials">MD</span>
+            </div>
+            <div class="identity">
+              <h3 class="name">Mamadou Diallo</h3>
+              <div class="rating" >
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+              </div>
+            </div>
+          </div>
+          <p class="comment">J'ai adoré les cours de cuisine. Les chefs sont très professionnels.</p>
+        </article>
+         <!-- 3. Aissatou Ba -->
+        <article class="card" >
+          <div class="card-header">
+            <div class="avatar" aria-hidden="true">
+              <span class="avatar-initials">AB</span>
+            </div>
+            <div class="identity">
+              <h3 class="name">Aissatou Ba</h3>
+              <div class="rating">
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+              </div>
+            </div>
+          </div>
+          <p class="comment">Service de traiteur impeccable pour mon mariage. Tout était parfait !</p>
+        </article>
+         <!-- 4. Ousmane Sall -->
+        <article class="card" >
+          <div class="card-header">
+            <div class="avatar" aria-hidden="true">
+              <span class="avatar-initials">OS</span>
+            </div>
+            <div class="identity">
+              <h3 class="name">Ousmane Sall</h3>
+              <div class="rating">
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+              </div>
+            </div>
+          </div>
+          <p class="comment">La meilleure plateforme pour découvrir la cuisine sénégalaise.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+    <section id="commencer">
+        <h2>Prêt à commencer ?<br>Commandez dès maintenant.</h2>
+        <span>Découvrez nos restaurants partenaires et faites-vous livrer vos plats préférés.</span>
+        <br>
+        <button class="btn-header-1">Trouver un restaurant !</button>
+    </section>
+{% endblock content %}
+    

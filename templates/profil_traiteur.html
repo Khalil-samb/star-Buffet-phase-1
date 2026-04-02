@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+    
+    <!-- Affichez les champs de votre modèle Traiteur ici -->
+    <section class="affichage-image">
+        
+        <img src=" {{ traiteurs.image.url }}" alt="image details traiteur">
+        <div class="verifier">
+            <span><i class="fa-solid fa-star" style="color: yellow;"></i> {{traiteurs.note}} </span>
+            <p><i class="fa-solid fa-check" style="color: green;"></i> {{traiteurs.verifie}} </p>
+        </div>
+    </section>
+    <section class="infos-traiteurs">
+        <div class="infos-gauche">
+            <div class="a_propos">
+                <h2>A propos</h2>
+                <p> {{traiteurs.nom_complet}} </p>
+            </div>
+            <div class="specialites">
+                <h2>spécialités</h2>
+                <p> {{traiteurs.specialites}} </p>
+            </div>
+            <div class="servive_proposes">
+                <h2>Services proposés</h2>
+                <div class="service_position">
+                    <p><i class="fa-solid fa-check" style="color: green;"></i>mariage</p>
+                    <p><i class="fa-solid fa-check" style="color: green;"></i>Cocktails</p>
+                    <p><i class="fa-solid fa-check" style="color: green;"></i>Anniversaire</p>
+                    <p><i class="fa-solid fa-check" style="color: green;"></i>cuisine sur mesure</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="infos-droit">
+            <div class="contact_traiteur">
+                <h2>Contact</h2>
+                <p><i class="fa-solid fa-map-location"></i> {{traiteurs.adresse}} </p>
+                <p> <i class="fa-solid fa-phone"></i> {{traiteurs.telephone}} </p>
+                <address><i class="fa-regular fa-address-card"></i> {{traiteurs.adresse}} </address>
+            </div>
+            <div class="experience_traiteur">
+                <h2>Expérience</h2>
+                <p><i class="fa-solid fa-flask"></i> {{traiteurs.annees_experience}} ans d'experience</p>
+            </div>
+            <div class="langues_parlee">
+                <h2>langues parlées</h2>
+                <div class="langues">
+                    <p>francais</p>
+                    <p>English</p>
+                    <p>Arabe</p>
+                </div>
+            </div>
+            <div class="appel">
+                <button><i class="fa-solid fa-phone"></i> Contacter</button>
+            </div>
+
+        </div>
+    </section>
+{% endblock %}

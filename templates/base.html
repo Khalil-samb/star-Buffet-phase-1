@@ -1,0 +1,75 @@
+{% load static  %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title>  {% block title %} site {% endblock %}</title>
+</head>
+<body>
+    <header class="en-tete" >
+        <div class="logo-tete">
+            <img src="{% static 'images/logo.png' %}">
+            
+        </div>
+        <ul>
+            <li><a href="{% url 'accueil' %}">Accueil</a></li>
+            <li><a href="">Restaurants</a></li>
+            <li><a href="">Cours de cuisine</a></li>
+            <li><a href="{% url 'liste_traiteurs' %}">Traiteurs</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+        <div class="button-container">
+            <a  href="authentification.html" class="btn-secondary">Connexion</a>
+            <button class="btn btn-primary">Inscription</button>
+        </div>
+
+     </header>
+
+    {% block content %}
+        
+    {% endblock  %}
+
+    
+    <section id="Contact" >
+        <div class="propos">
+            <h3>A propos</h3>
+            <div class="list" >
+                <h4>Qui sommes nous</h4>
+                <h4>Contact</h4>
+                <h4>Mentions légales</h4>
+                <h4>politique de confidence</h4>
+            </div>
+        </div>
+        <div class="service">
+            <h3>services</h3>
+            <div class="list" >
+                <h4>Traiteurs</h4>
+                <h4>Restaurants</h4>
+                <h4>Cours de cuisine</h4>
+            </div>
+        </div>
+        <div class="espace">
+            <h3>Espace pro</h3>
+            <div class="list" >
+                <h4>Devenir partenaire</h4>
+                <h4>Connexion</h4>
+                <h4>FAQ professionnels</h4>
+            </div>
+        </div>
+        <div class="contacter">
+            <h3>Contact</h3>
+            <div class="list" >
+                <h4>Star Buffet</h4>
+                <h4>Dakar, senegal</h4>
+                <h4>Tel:+221 77 000 00 00</h4>
+                <h4>Email: contact@gmail.com</h4>
+            </div>
+        </div>
+    </section>
+    <footer id="footer">
+        <p>© 2025 Star Buffet. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

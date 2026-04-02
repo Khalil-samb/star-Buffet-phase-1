@@ -1,0 +1,1227 @@
+body {
+    background-color: rgb(243, 230, 217);
+}
+.form-control {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #ff3300;
+    color: rgb(37, 32, 32);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================Le haut de la page header=============== */
+/* Reset basique */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0b1a2c;
+    z-index: 1000;
+}
+.en-tete {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #f5f5f5;
+   
+}
+
+/* Logo */
+.logo-tete img {
+    height: 40px;
+}
+
+/* Menu */
+.en-tete ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.en-tete ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Lien actif (Traiteurs) */
+.en-tete ul li a:hover {
+    color: #f59e0b;
+}
+
+/* Si tu veux forcer "Traiteurs" actif */
+.en-tete ul li a.active {
+    background-color: #f59e0b;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+/* Boutons à droite */
+.button-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Connexion */
+.btn-secondary {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Inscription */
+.btn-primary {
+    background-color: #f59e0b;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #d97706;
+}
+
+/*================= SECTION FOOTER PRINCIPALE =================*/
+#Contact {
+    background-color: #0b1a2c;
+    color: #cbd5e1;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 60px 80px;
+    font-family: Arial, sans-serif;
+}
+
+/* BLOCS */
+#Contact > div {
+    width: 22%;
+    min-width: 200px;
+}
+
+/* TITRES */
+#Contact h3 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* LISTES */
+.list h4 {
+    margin: 10px 0;
+    font-weight: normal;
+    font-size: 14px;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+/* HOVER */
+.list h4:hover {
+    color: #ffffff;
+}
+
+/* FOOTER BAS */
+#footer {
+    background-color: #0b1a2c;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #1e293b;
+}
+
+#footer p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+
+
+/* ===================Page acceuil============================ */
+/* RESET */
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f6f2;
+    color: #333;
+} */
+
+/* ================= HERO ================= */
+#accueil {
+    background: linear-gradient(rgba(120,60,0,0.8), rgba(120,60,0,0.8)),
+                url("../images/banner-head-accueil.jpg") center/cover;
+    color: white;
+    padding: 80px 10%;
+}
+
+.position {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.description h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.description span {
+    color: #ffcc70;
+}
+
+.description p {
+    line-height: 1.6;
+}
+
+.image img {
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ================= STATS ================= */
+#Restaurants {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    padding: 40px;
+}
+
+.restos {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.restos strong {
+    color: #c46a00;
+    font-size: 20px;
+}
+
+/* ================= SERVICES ================= */
+#cuisine {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.first h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.second {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.bote {
+    background: #fff3dc;
+    padding: 25px;
+    border-radius: 12px;
+    width: 250px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.bote:hover {
+    transform: translateY(-5px);
+}
+
+.bote h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #c46a00;
+}
+
+/* ================= MAP ================= */
+#Traiteurs {
+    background: #efe3d3;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+#Traiteurs iframe {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 12px;
+}
+
+/* ================= TESTIMONIALS ================= */
+.testimonials {
+    padding: 80px 10%;
+    background: #f8f6f2;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    background: #ffcc70;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rating {
+    color: gold;
+}
+
+/* ================= CTA ================= */
+#commencer {
+    background: linear-gradient(rgba(120,60,0,0.8), rgba(120,60,0,0.8)),
+                url("../images/banner-head-accueil.jpg") center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+#commencer h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.btn-header-1 {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #ffcc70;
+    color: #333;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-header-1:hover {
+    background: #ffb347;
+}
+
+/* ===========page traiteur================ */
+/* Section d'affichage */
+/* ── HERO ── */
+  .affichage {
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    padding: 3rem 2rem;
+    background: url("../images/banner-caterers.jpg" ) center/cover no-repeat;
+    overflow: hidden;
+  }
+  .affichage::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: rgba(0,0,0,0.45);
+  }
+  .affichage .description {
+    position: relative; z-index: 1;
+    max-width: 520px;
+  }
+  .affichage h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.6rem;
+  }
+  .affichage p {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.6;
+  }
+  .titre{
+    margin-bottom: 100px;
+  }
+
+  /* ── FILTRES ── */
+  .filtre {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.2rem 2rem;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+  }
+  .filtre h1 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-right: 0.5rem;
+    white-space: nowrap;
+  }
+  .choix {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    flex: 1;
+  }
+  .choix label {
+    font-size: 0.8rem;
+    color: #666;
+    white-space: nowrap;
+  }
+  .choix select {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.88rem;
+    background: #fff;
+    cursor: pointer;
+    outline: none;
+    color: #333;
+  }
+  .choix select:focus { border-color: #e8a840; }
+
+  .btn-filtres {
+    display: flex;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+  .btn-filtres button {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.42rem 1rem;
+    border-radius: 6px;
+    border: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.15s;
+  }
+  .btn-filtres button:hover { opacity: 0.85; }
+  .filtrer {
+    background: #e8a840;
+    color: #fff;
+  }
+  .reinisialiser {
+    background: transparent;
+    border: 1px solid #ccc !important;
+    color: #444;
+  }
+
+  /* ── LISTE TRAITEURS ── */
+  .liste-traiteurs {
+    max-width: 860px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .carte-traiteur {
+    display: flex;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #ede8df;
+  }
+  .carte-traiteur img {
+    width: 200px;
+    height: 160px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .carte-info {
+    flex: 1;
+    padding: 1rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.3rem;
+    position: relative;
+  }
+  .badge-verifie {
+    position: absolute;
+    top: 0.8rem; left: 1.2rem;
+    background: #22c55e;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 20px;
+  }
+  .carte-info .nom {
+    margin-top: 1.6rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #222;
+  }
+  .carte-info .experience {
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .carte-info .label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #555;
+    margin-top: 0.3rem;
+  }
+  .carte-info .valeur {
+    font-size: 0.82rem;
+    color: #444;
+  }
+  .carte-info .tel {
+    font-size: 0.82rem;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  .carte-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 1rem 1.2rem;
+    flex-shrink: 0;
+  }
+  .note {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #e8a840;
+  }
+  .note i { font-size: 0.9rem; }
+  .btn-profil {
+    background: #e8a840;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.45rem 1.1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s;
+    text-decoration: none;
+  }
+  .btn-profil:hover { background: #d4952e; }
+
+  .aucun-traiteur {
+    text-align: center;
+    padding: 3rem;
+    color: #999;
+    font-size: 1rem;
+  }
+
+  /* ── CTA BAS ── */
+  #commencer {
+    background: url("../images/banner-head-accueil.jpg") center/cover no-repeat;
+    position: relative;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-top: 2rem;
+    overflow: hidden;
+  }
+  #commencer::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: rgba(140, 70, 20, 0.7);
+  }
+  #commencer h2,
+  #commencer span,
+  #commencer a{
+    position: relative; z-index: 1;
+  }
+  #commencer h2 {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+  #commencer span {
+    display: block;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    text-decoration: none;
+  }
+  .btn-devenir {
+    background: #fff;
+    color: #c47a1a;
+    border: none;
+    border-radius: 24px;
+    padding: 0.65rem 1.8rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .btn-devenir:hover { background: #f5f0e8; }
+
+  @media (max-width: 600px) {
+    .carte-traiteur { flex-direction: column; }
+    .carte-traiteur img { width: 100%; height: 180px; }
+    .carte-actions { flex-direction: row; padding: 0.8rem 1rem; }
+  }
+
+  /* =======================Style Authentification ========================== */
+  /* ══ SIGNIN PAGE ══ */
+.signin-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.60), rgba(0,0,0,0.60)),
+    url('../images/banner-head-accueil.jpg') center/cover no-repeat fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.signin-title {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.signin-card {
+  background: rgba(20, 20, 20, 0.75);
+  border-radius: 12px;
+  padding: 2rem 2rem 1.5rem;
+  width: 100%;
+  max-width: 380px;
+}
+
+.signin-card h2 {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 0 0 1.25rem;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 50px;
+  padding: 0 1rem;
+  margin-bottom: 0.85rem;
+  height: 46px;
+}
+
+.field-icon {
+  color: #aaa;
+  margin-right: 10px;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.field input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+  color: #222;
+  height: 100%;
+  padding: 0;
+}
+
+.field input::placeholder {
+  color: #aaa;
+}
+
+.show-pwd {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  font-size: 13px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.show-pwd input {
+  width: 15px;
+  height: 15px;
+  accent-color: #29b6f6;
+}
+
+.btn-signin {
+  width: 100%;
+  background: #29b6f6;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  height: 46px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: background 0.2s;
+}
+
+.btn-signin:hover {
+  background: #0288d1;
+}
+
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.bottom-row label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.bottom-row label input {
+  accent-color: #29b6f6;
+}
+
+.forgot {
+  color: #ccc;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  color: #29b6f6;
+}
+
+.signup-row {
+  text-align: center;
+  margin-top: 1rem;
+  color: #aaa;
+  font-size: 13px;
+}
+
+.signup-row a {
+  color: #29b6f6;
+  text-decoration: none;
+}
+
+.signup-row a:hover {
+  text-decoration: underline;
+}
+
+/* ===========profil traiteur==================== */
+/* ===== TRAITEUR DETAIL PAGE - CSS ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=DM+Sans:wght@300;400;500&display=swap');
+
+
+/* ===== PAGE TITLE ===== */
+
+.titre h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #975f05;
+  background: #ffffff;
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.10);
+  font-weight: bolder;
+}
+
+/* ===== IMAGE SECTION ===== */
+.affichage-image {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 1rem auto;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 260px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+}
+
+.affichage-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.verifier {
+  position: absolute;
+  bottom: 14px;
+  left: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.verifier span {
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.verifier span i {
+  color: #f5c518 !important;
+  font-size: 0.85rem;
+}
+
+.verifier p {
+  background: rgba(255,255,255,0.92);
+  color: #2db34a;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 4px 11px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+}
+
+.verifier p i {
+  color: #2db34a !important;
+}
+
+/* ===== INFO SECTIONS LAYOUT ===== */
+.infos-traiteurs {
+  display: flex;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  padding: 0 0.5rem;
+  align-items: flex-start;
+}
+
+/* ===== LEFT COLUMN ===== */
+.infos-gauche {
+  flex: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.infos-gauche > div {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.2rem 1.4rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  border: 1px solid #f0ece4;
+}
+
+.infos-gauche h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #f0ece4;
+}
+
+.a_propos p {
+  font-size: 0.9rem;
+  color: #777;
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+/* ===== SPECIALITES (tag pills) ===== */
+.specialites p {
+  display: inline-block;
+  background: #f3f0ea;
+  color: #444;
+  font-size: 0.82rem;
+  font-weight: 400;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-right: 8px;
+  margin-top: 4px;
+  border: 1px solid #e5e1d9;
+}
+
+/* ===== SERVICES ===== */
+.service_position {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem 0.5rem;
+  margin-top: 0.2rem;
+}
+
+.service_position p {
+  font-size: 0.88rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.service_position p i {
+  color: #2db34a !important;
+  font-size: 0.85rem;
+}
+
+/* ===== RIGHT COLUMN ===== */
+.infos-droit {
+  flex: 0.9;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.infos-droit > div {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  border: 1px solid #f0ece4;
+}
+
+.infos-droit h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #f0ece4;
+}
+
+/* ===== CONTACT ===== */
+.contact_traiteur p,
+.contact_traiteur address {
+  font-size: 0.88rem;
+  color: #555;
+  margin-bottom: 0.45rem;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-style: normal;
+}
+
+.contact_traiteur i {
+  color: #888;
+  font-size: 0.9rem;
+  width: 16px;
+  text-align: center;
+}
+
+/* ===== EXPERIENCE ===== */
+.experience_traiteur p {
+  font-size: 0.88rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.experience_traiteur i {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* ===== LANGUES (tag pills) ===== */
+.langues {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 0.2rem;
+}
+
+.langues p {
+  display: inline-block;
+  background: #f3f0ea;
+  color: #444;
+  font-size: 0.82rem;
+  padding: 5px 13px;
+  border-radius: 20px;
+  border: 1px solid #e5e1d9;
+}
+
+/* ===== CONTACT BUTTON ===== */
+.appel {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.appel button {
+  width: 100%;
+  background: #5b4fcf;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 13px 0;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 14px rgba(91,79,207,0.35);
+  letter-spacing: 0.02em;
+}
+
+.appel button:hover {
+  background: #4a3fbb;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(91,79,207,0.45);
+}
+
+.appel button:active {
+  transform: translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 680px) {
+  .infos-traiteurs {
+    flex-direction: column;
+  }
+
+  .affichage-image {
+    height: 200px;
+    border-radius: 10px;
+    margin: 0.7rem 0.7rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    padding: 1rem 1rem 0.3rem;
+  }
+
+  .service_position {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============style devenir traiteurs =============== */
+/* ===== TRAITEUR FORM - STYLE CENTRÉ ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ===== CENTRAGE DANS LA PAGE ===== */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background-color: #e8edf0;
+  min-height: calc(100vh - 140px);
+}
+
+/* ===== MODAL CARD ===== */
+.form-modal {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 2.5rem 2.8rem 2rem;
+  width: 100%;
+  max-width: 580px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.10);
+}
+
+/* ===== TITRE ===== */
+.form-modal h2 {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 1.8rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== MESSAGES ===== */
+.success-msg {
+  text-align: center;
+  color: #1abc9c;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.form-errors p {
+  color: #e74c3c;
+  font-size: 0.82rem;
+  margin-bottom: 0.3rem;
+}
+
+/* ===== GRILLE DU FORMULAIRE ===== */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem 1rem;
+}
+
+.form-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+/* ===== INPUTS ===== */
+.form-grid input,
+.form-grid textarea,
+.form-grid select {
+  width: 100%;
+  background: #eef3f3;
+  border: 1.5px solid #eef3f3;
+  border-radius: 8px;
+  padding: 13px 15px;
+  font-size: 0.85rem;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  outline: none;
+  transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+  resize: none;
+}
+
+.form-grid input::placeholder,
+.form-grid textarea::placeholder {
+  color: #9eadad;
+  font-size: 0.83rem;
+}
+
+.form-grid input:focus,
+.form-grid textarea:focus,
+.form-grid select:focus {
+  background: #e2ecec;
+  border-color: #1abc9c;
+  box-shadow: 0 0 0 3px rgba(26, 188, 156, 0.15);
+}
+
+/* ===== TEXTAREA ===== */
+.form-grid textarea {
+  height: 120px;
+}
+
+/* ===== INPUT FILE ===== */
+.form-grid input[type="file"] {
+  padding: 10px 15px;
+  color: #777;
+  cursor: pointer;
+}
+
+/* ===== BOUTON SUBMIT ===== */
+.form-submit {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.6rem;
+}
+
+.form-submit button {
+  background: #f5c518 ;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 80px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  letter-spacing: 0.03em;
+}
+
+.form-submit button:hover {
+  background: #f5c518 ;
+  transform: translateY(-1px);
+}
+
+.form-submit button:active {
+  transform: translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 560px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-modal {
+    padding: 2rem 1.4rem 1.5rem;
+  }
+}

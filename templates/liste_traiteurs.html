@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+   Liste des traiteurs
+{% endblock title %}
+
+{% block content %}   
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- ══ HERO ══ -->
+<section class="affichage">
+  <div class="description">
+    <h1>Nos Traiteurs</h1>
+    <p>Découvrez nos traiteurs professionnels pour vos événements, mariages, baptêmes et réceptions.</p>
+  </div>
+</section>
+
+<!-- ══ FILTRES ══ -->
+<section class="filtre">
+  <h1>Filtres</h1>
+  <form class="choix" method="GET">
+    <label for="specialite">Spécialité</label>
+    <select name="specialite" id="specialite">
+      <option value="">Toutes les spécialités</option>
+      <option value="wolof">Wolof</option>
+      <option value="serere">Sérère</option>
+      <option value="toucouleur">Toucouleur</option>
+      <option value="francais">Français</option>
+      <option value="indien">Indien</option>
+      <option value="japonais">Japonais</option>
+    </select>
+
+    <label for="statut">Statut</label>
+    <select name="statut" id="statut">
+      <option value="">Tous les traiteurs</option>
+      <option value="verifie">Vérifiés</option>
+      <option value="non_verifie">Non vérifiés</option>
+    </select>
+  </form>
+
+  <div class="btn-filtres">
+    <button type="submit" form="filtre-form" class="filtrer">
+      <i class="fa-solid fa-filter"></i> Filtrer
+    </button>
+    <button type="button" class="reinisialiser" onclick="window.location.href=window.location.pathname">
+      <i class="fa-solid fa-rotate-right"></i> Réinitialiser
+    </button>
+  </div>
+</section>
+
+<!-- ══ LISTE TRAITEURS ══ -->
+<section class="liste-traiteurs">
+  {% if traiteurs %}
+    {% for t in traiteurs %}
+    <div class="carte-traiteur">
+      {% if t.image %}
+        <img src="{{ t.image.url }}" alt="{{ t.nom_complet }}">
+      {% else %}
+        <img src="{% static 'image/default.png' %}" alt="Photo par défaut">
+      {% endif %}
+
+      <div class="carte-info">
+        {% if t.verifie %}
+          <span class="badge-verifie"><i class="fa-solid fa-circle-check"></i> Vérifié</span>
+        {% endif %}
+        <p class="nom">{{ t.nom_complet }}</p>
+        <p class="experience">{{ t.annees_experience|default:"—" }} ans d'expérience</p>
+        <p class="label">Spécialités :</p>
+        <p class="valeur">{{ t.specialites }}</p>
+        <p class="tel"><i class="fa-solid fa-phone"></i> {{ t.telephone }}</p>
+      </div>
+
+      <div class="carte-actions">
+        <span class="note">
+          <i class="fa-solid fa-star"></i>
+          {{ t.note|default:"0.0" }}
+        </span>
+        <a href="{% url 'profil_traiteur' t.pk %}" class="btn-profil">Voir le profil</a>
+      </div>
+    </div>
+    {% endfor %}
+
+  {% else %}
+    <p class="aucun-traiteur">Aucun traiteur n'a été enregistré.</p>
+  {% endif %}
+</section>
+
+<!-- ══ CTA ══ -->
+<section id="commencer">
+  <h2>Vous êtes traiteur ?</h2>
+  <span>Rejoignez notre réseau et développez votre activité événementielle !</span>
+  <a href="{%url 'contact_traiteurs'%}"  class="btn-devenir">Devenir traiteur</a>
+</section>
+{% endblock %}
+    
